@@ -1,0 +1,13 @@
+series_id,series_name,regime,obs_count,avg_value,avg_change,avg_abs_change,unusual_count,unusual_share
+CBBTCUSD,Bitcoin (Coinbase USD),Low,259,74848.4917,0.003889,0.021436,20,0.0772
+CBBTCUSD,Bitcoin (Coinbase USD),Medium,256,87996.0484,0.001127,0.018164,23,0.0898
+CBBTCUSD,Bitcoin (Coinbase USD),High,258,77521.6141,-0.00342,0.022664,23,0.0891
+CBETHUSD,Ethereum (Coinbase USD),Low,259,3162.4407,0.004499,0.02558,17,0.0656
+CBETHUSD,Ethereum (Coinbase USD),Medium,256,2874.9929,0.001256,0.027739,22,0.0859
+CBETHUSD,Ethereum (Coinbase USD),High,258,2272.5203,-0.005055,0.032278,23,0.0891
+VIXCLS,CBOE Volatility Index (VIX),Low,259,14.0864,-0.153707,0.47417,10,0.0386
+VIXCLS,CBOE Volatility Index (VIX),Medium,256,16.7286,-0.130234,0.833125,16,0.0625
+VIXCLS,CBOE Volatility Index (VIX),High,258,22.3807,0.327403,2.062597,39,0.1512
+DGS10,10-Year Treasury Yield,Low,259,4.3429,0.000193,0.037568,13,0.0502
+DGS10,10-Year Treasury Yield,Medium,256,4.3755,0.003555,0.033633,11,0.043
+DGS10,10-Year Treasury Yield,High,258,4.3598,0.000233,0.044729,24,0.093

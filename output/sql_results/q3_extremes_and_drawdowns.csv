@@ -1,0 +1,5 @@
+series_id,series_name,period_min,period_max,worst_drawdown,worst_drawdown_date
+CBBTCUSD,Bitcoin (Coinbase USD),39547.64,123365.63,-0.651252,2026-12-04
+CBETHUSD,Ethereum (Coinbase USD),1328.01,4831.24,-0.72512,2026-12-04
+DGS10,10-Year Treasury Yield,3.63,5.31,-1.07,2024-09-16
+VIXCLS,CBOE Volatility Index (VIX),11.86,52.33,-38.86,2025-12-24

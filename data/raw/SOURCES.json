@@ -1,0 +1,54 @@
+{
+  "source": "Federal Reserve Bank of St. Louis, FRED",
+  "download_pattern": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES_ID>",
+  "series": [
+    {
+      "series_id": "CBBTCUSD",
+      "name": "Bitcoin (Coinbase USD)",
+      "frequency": "Daily, USD",
+      "url": "https://fred.stlouisfed.org/series/CBBTCUSD",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2014-12-01",
+      "last_observation": "2026-12-17",
+      "rows": 4400,
+      "sha256": "713a79fa8887f74287c34ed3b4bd7f15a77fdbe1cd008736bad946c8dc72a0b7"
+    },
+    {
+      "series_id": "CBETHUSD",
+      "name": "Ethereum (Coinbase USD)",
+      "frequency": "Daily, USD",
+      "url": "https://fred.stlouisfed.org/series/CBETHUSD",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBETHUSD",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "2016-05-18",
+      "last_observation": "2026-12-17",
+      "rows": 3866,
+      "sha256": "5bddf8a5707d4f1aba1a31cd7419553a2fd134c1b984dcf79f1c229d96eec2c0"
+    },
+    {
+      "series_id": "VIXCLS",
+      "name": "CBOE Volatility Index (VIX)",
+      "frequency": "Daily close, index",
+      "url": "https://fred.stlouisfed.org/series/VIXCLS",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1990-01-02",
+      "last_observation": "2026-12-16",
+      "rows": 9642,
+      "sha256": "1824c70b159394a9c3b112002a244694d0d728dff1a4616758ef49af4768576b"
+    },
+    {
+      "series_id": "DGS10",
+      "name": "10-Year Treasury Yield",
+      "frequency": "Daily, percent",
+      "url": "https://fred.stlouisfed.org/series/DGS10",
+      "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+      "pulled_at_ct": "2026-12-18 04:46 CT",
+      "first_observation": "1962-01-02",
+      "last_observation": "2026-12-16",
+      "rows": 16947,
+      "sha256": "2b686c4acc9a4f69a78eb50ee516441a24a680bdb8ff541a8a5741804c8ff323"
+    }
+  ]
+}

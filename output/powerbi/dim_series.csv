@@ -1,0 +1,5 @@
+series_id,series_name,unit,change_kind,frequency,is_primary,is_regime_indicator
+CBBTCUSD,Bitcoin (Coinbase USD),$,pct,"Daily, USD",True,False
+CBETHUSD,Ethereum (Coinbase USD),$,pct,"Daily, USD",False,False
+VIXCLS,CBOE Volatility Index (VIX),index,diff,"Daily close, index",False,True
+DGS10,10-Year Treasury Yield,%,diff,"Daily, percent",False,False

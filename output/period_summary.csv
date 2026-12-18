@@ -1,0 +1,5 @@
+series_id,series_name,unit,change_kind,start_value,latest_value,total_change,min_value,min_date,max_value,max_date,max_drawdown,max_drawdown_date,unusual_days,latest_trend,latest_ma_short,latest_ma_long
+CBBTCUSD,Bitcoin (Coinbase USD),$,pct,42056.3,44770.85,0.064546,39547.64,2024-01-22,123365.63,2025-08-12,-0.651252,2026-12-04,66,Downtrend,53468.8665,67838.468
+CBETHUSD,Ethereum (Coinbase USD),$,pct,2297.44,1435.58,-0.375139,1328.01,2026-12-04,4831.24,2025-08-21,-0.72512,2026-12-04,62,Downtrend,1560.135,1979.5338
+VIXCLS,CBOE Volatility Index (VIX),index,diff,12.45,23.77,11.32,11.86,2024-05-21,52.33,2025-04-08,-38.86,2025-12-24,65,Uptrend,24.2255,21.1824
+DGS10,10-Year Treasury Yield,%,diff,3.88,4.9,1.02,3.63,2024-09-16,5.31,2026-10-05,-1.07,2024-09-16,48,Downtrend,4.9465,5.0076
